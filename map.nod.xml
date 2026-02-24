@@ -1,0 +1,17 @@
+<nodes>
+    <!-- 4 inner intersections (traffic lights) -->
+    <node id="J00" x="0"    y="0"    type="traffic_light"/>
+    <node id="J01" x="200"  y="0"    type="traffic_light"/>
+    <node id="J10" x="0"    y="-200" type="traffic_light"/>
+    <node id="J11" x="200"  y="-200" type="traffic_light"/>
+
+    <!-- 8 boundary entry/exit nodes -->
+    <node id="north0" x="0"    y="200"  type="priority"/>
+    <node id="north1" x="200"  y="200"  type="priority"/>
+    <node id="south0" x="0"    y="-400" type="priority"/>
+    <node id="south1" x="200"  y="-400" type="priority"/>
+    <node id="west0"  x="-200" y="0"    type="priority"/>
+    <node id="west1"  x="-200" y="-200" type="priority"/>
+    <node id="east0"  x="400"  y="0"    type="priority"/>
+    <node id="east1"  x="400"  y="-200" type="priority"/>
+</nodes>

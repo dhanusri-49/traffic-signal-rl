@@ -1,0 +1,40 @@
+<routes>
+    <vType id="car" accel="2.6" decel="4.5" sigma="0.5"
+           length="5" minGap="2.5" maxSpeed="13.89" color="1,1,0"/>
+
+    <!-- West to East (top row) -->
+    <route id="WE_top" edges="w0_J00 J00_J01 J01_e0"/>
+    <!-- East to West (top row) -->
+    <route id="EW_top" edges="e0_J01 J01_J00 J00_w0"/>
+
+    <!-- West to East (bottom row) -->
+    <route id="WE_bot" edges="w1_J10 J10_J11 J11_e1"/>
+    <!-- East to West (bottom row) -->
+    <route id="EW_bot" edges="e1_J11 J11_J10 J10_w1"/>
+
+    <!-- North to South (left column) -->
+    <route id="NS_left"  edges="n0_J00 J00_J10 J10_s0"/>
+    <!-- South to North (left column) -->
+    <route id="SN_left"  edges="s0_J10 J10_J00 J00_n0"/>
+
+    <!-- North to South (right column) -->
+    <route id="NS_right" edges="n1_J01 J01_J11 J11_s1"/>
+    <!-- South to North (right column) -->
+    <route id="SN_right" edges="s1_J11 J11_J01 J01_n1"/>
+
+    <!-- Diagonal routes -->
+    <route id="diag_WE" edges="w0_J00 J00_J10 J10_J11 J11_e1"/>
+    <route id="diag_EW" edges="e0_J01 J01_J00 J00_J10 J10_w1"/>
+
+    <!-- Flows — higher period = fewer vehicles = manageable traffic -->
+    <flow id="f_WE_top"   route="WE_top"   begin="0" end="3600" period="10" type="car"/>
+    <flow id="f_EW_top"   route="EW_top"   begin="0" end="3600" period="12" type="car"/>
+    <flow id="f_WE_bot"   route="WE_bot"   begin="0" end="3600" period="10" type="car"/>
+    <flow id="f_EW_bot"   route="EW_bot"   begin="0" end="3600" period="12" type="car"/>
+    <flow id="f_NS_left"  route="NS_left"  begin="0" end="3600" period="10" type="car"/>
+    <flow id="f_SN_left"  route="SN_left"  begin="0" end="3600" period="12" type="car"/>
+    <flow id="f_NS_right" route="NS_right" begin="0" end="3600" period="10" type="car"/>
+    <flow id="f_SN_right" route="SN_right" begin="0" end="3600" period="12" type="car"/>
+    <flow id="f_diag_WE"  route="diag_WE"  begin="0" end="3600" period="15" type="car"/>
+    <flow id="f_diag_EW"  route="diag_EW"  begin="0" end="3600" period="15" type="car"/>
+</routes>
